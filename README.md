@@ -12,14 +12,6 @@ This repository rebuilds a prototype that ran on OpenAI, Pinecone and Firebase, 
 evaluation. It covers the whole lifecycle: design, infrastructure as code, data, retrieval, agents,
 MLOps, evaluation, delivery and monitoring.
 
-## Status
-
-Finished and **decommissioned on 2026-10-28**: the Azure resources were deleted to stop all costs,
-and the workflows that reach Azure are disabled. The demo below was recorded on the live system
-the same day, and every result in this page was measured on it. Everything can be rebuilt from an
-empty resource group in about 15 minutes, AI Search creation and model training aside: see
-[Reproduce it](#reproduce-it).
-
 ## Demo
 
 Three questions, one per agent: an allergen question answered from the shop's documents (details),
